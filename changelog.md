@@ -1,4 +1,4 @@
-# 1.2.0
+# 1.2.1
 - Fixed an issue where some reverified levels showed old verifiers
 
 # 1.2.0
