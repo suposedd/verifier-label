@@ -40,7 +40,7 @@ class $modify(LevelInfoLayer) {
         m_fields->m_button = buildLabel(creatorInfoMenu, m_level->m_demonDifficulty == 5, [this] {
             FLAlertLayer::create("Verifiers",
                 fmt::format("{}", fmt::join(currentResult().verifiers, "\n")),
-                "CLOSE")->show();
+                "Close")->show();
         });
 
         if (!m_fields->m_button) {

@@ -1,4 +1,7 @@
 # 1.2.0
+- Fixed an issue where some reverified levels showed old verifiers
+
+# 1.2.0
 - Added a full list of verifiers when clicking on the label on levels with more than 2 verifiers
 - Code cleanup
 
